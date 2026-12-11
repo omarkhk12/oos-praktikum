@@ -1,0 +1,52 @@
+[
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.02,
+      "date": "19.10.2026",
+      "amount": 500.0,
+      "description": "deposit"
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.02,
+      "date": "19.10.2026",
+      "amount": 50.0,
+      "description": "deposit2"
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.02,
+      "date": "19.10.2026",
+      "amount": -300.0,
+      "description": "deposit3"
+    }
+  },
+  {
+    "CLASSNAME": "OutgoingTransfer",
+    "INSTANCE": {
+      "sender": "Ahmed",
+      "recipient": "vermiete",
+      "date": "16.11.2026",
+      "amount": 1200.0,
+      "description": "Miete"
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.02,
+      "date": "16.11.2026",
+      "amount": 100.0,
+      "description": "nicht gültig payment"
+    }
+  }
+]
